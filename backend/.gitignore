@@ -1,0 +1,17 @@
+# Node / Python cache
+node_modules/
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+.env
+*.env
+
+# Docker artifacts
+*.log
+*.pid
+
+# Build artifacts
+dist/
+build/
